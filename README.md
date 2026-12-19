@@ -2,7 +2,7 @@
 
 My graduation project for Python Start 2 at Algorithmics Phnom Penh.
 
-A two-player Ping Pong game made in Python with pygame.
+A two player Ping Pong game made in Python with pygame.
 
 ## How to play
 - Red player (left): **W** = up, **S** = down
