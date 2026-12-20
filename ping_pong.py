@@ -65,6 +65,7 @@ while game:
 
         # if the ball hits a racket, bounce back
         # (the speed check stops the ball getting stuck in the racket)
+        #colliderect If the ball is touching the red racket, and the ball is moving left, flip its direction so it bounces back.
         if ball.colliderect(red) and speed_x < 0:
             speed_x *= -1
         if ball.colliderect(blue) and speed_x > 0:
@@ -84,6 +85,7 @@ while game:
 
         # show the score in the window title
         # str() turns a number into text
+        #set_caption writes text in the title bar at the top of the window, and I use it to show the score
         display.set_caption("Red " + str(red_score) + " : " + str(blue_score) + " Blue")
 
         # first to 5 points wins, then the game stops
